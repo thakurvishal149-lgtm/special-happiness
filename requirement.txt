@@ -1,0 +1,10 @@
+PyTDC
+rdkit
+scikit-learn
+xgboost
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+random forest
