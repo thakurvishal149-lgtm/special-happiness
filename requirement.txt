@@ -1,5 +1,4 @@
 PyTDC
-rdkit-pypi
 scikit-learn
 xgboost
 pandas
@@ -7,4 +6,4 @@ numpy
 scipy
 matplotlib
 seaborn
-random forest
+
